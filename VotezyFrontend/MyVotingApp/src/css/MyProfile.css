@@ -1,0 +1,68 @@
+.profile-content {
+  /* background-color: green; */
+  width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+.name-logo {
+  background-color: #9fe1cb;
+  color: #085041;
+  width: 70px;
+  height: 70px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+  font-size: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.name-profile {
+  text-align: center;
+  font-size: 35px;
+}
+.role-profile {
+  font-size: 20px;
+  text-align: center;
+  background-color: gray;
+  margin-top: 5px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background-color: #eeedfe;
+  color: #3c3489;
+}
+
+.info-container {
+  background-color: white;
+  width: 450px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.info-text {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.highlight-text {
+  color: #085041;
+}
+hr {
+  border: 1px solid #e0e0e0;
+}
+
+.voting-status {
+  margin-top: 40px;
+  padding: 10px 20px;
+  width: 450px;
+  background-color: #e1f5ee;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.text-green {
+  color: #085041;
+}

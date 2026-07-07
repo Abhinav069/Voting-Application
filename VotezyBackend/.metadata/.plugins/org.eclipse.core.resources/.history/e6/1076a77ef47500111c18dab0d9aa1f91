@@ -1,0 +1,22 @@
+package com.AbhinavLearns.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.NativeQuery;
+
+import com.AbhinavLearns.model.UserData;
+
+
+public interface UserDataRepository extends JpaRepository<UserData, Long>{
+           Optional<UserData>  findByEmail(String email);
+           
+           @NativeQuery("Select Count(*) from users where role='ROLE_USER' ")
+           Long getVoterCount();
+           
+           @NativeQuery("Select Count(*) from users where role='ROLE_USER' and is_blocked=true")
+           Long getBlockedVoterCount();
+           
+           @NativeQuery("Select Count(*) from users where role='ROLE_USER' and has_voted=true ")
+           Long getVotersAlreadyVotedCount();
+}

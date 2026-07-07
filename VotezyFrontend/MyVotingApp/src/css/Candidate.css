@@ -1,0 +1,64 @@
+.candidate-info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.candidate-name-container {
+  display: flex;
+  justify-content: space-between;
+  min-width: 160px;
+  column-gap: 20px;
+}
+.candidate-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 50px;
+  border-radius: 100%;
+  background-color: beige;
+}
+.candidate-shorthand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slogan {
+  color: gray;
+}
+.common-margins {
+  margin-bottom: 10px;
+}
+
+.btnVoteCandidate,
+.btn-unblock-candidate,
+.btn-block-candidate {
+  background-color: white;
+  font-size: 14px;
+  padding: 5px 10px;
+  border: solid 2px #e0e0e0;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.cand-vote-count-style {
+  margin-bottom: 10px;
+}
+
+.btnVoteCandidate:hover,
+.btn-unblock-candidate:hover {
+  background-color: #9fe1cb;
+  color: #1d9e75;
+  cursor: pointer;
+}
+
+.btn-block-candidate:hover {
+  background: #fce8e6;
+  color: #9e3a2f;
+  cursor: pointer;
+}

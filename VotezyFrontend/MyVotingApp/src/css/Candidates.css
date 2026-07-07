@@ -1,0 +1,7 @@
+.candidates-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-around;
+  column-gap: 40px;
+  row-gap: 40px;
+}

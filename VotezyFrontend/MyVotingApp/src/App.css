@@ -1,0 +1,10 @@
+.show {
+  background-image: url("./assets/votingAnimated.avif");
+  background-size: cover;
+  min-height: 100vh;
+}
+.make-offwhite {
+  background-size: cover;
+  min-height: 100vh;
+  background-color: #f4f2ec;
+}

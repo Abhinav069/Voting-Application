@@ -1,0 +1,71 @@
+.election-status-header {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+}
+.hr-div {
+  width: 100px;
+}
+.election-settings-container {
+  margin-top: 20px;
+  /* background-color: purple; */
+  width: 1150px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+  align-items: center;
+}
+.common-election-settings {
+  /* background-color: beige; */
+  background-color: beige;
+  width: 720px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  column-gap: 25px;
+  border-radius: 18px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.election-start-icon-container {
+  /* background-color: blue; */
+  width: 100px;
+  height: 100px;
+  /* padding: 10px; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 50px;
+}
+.election-start-icon {
+  font-size: 40px;
+  padding: 10px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.election-start-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 60px;
+}
+.actual-election-start-button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.seperate-css-on-start:hover {
+  background-color: #9fe1cb;
+  color: #1d9e75;
+  cursor: pointer;
+}
+.seperate-css-on-declare:hover {
+  background: #fce8e6;
+  color: #9e3a2f;
+  cursor: pointer;
+}

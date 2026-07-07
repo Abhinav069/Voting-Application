@@ -1,0 +1,97 @@
+.winners-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  width: 1150px;
+  align-items: center;
+  /* background-color: blue; */
+}
+.winner {
+  background-color: beige;
+  width: 740px;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 40px;
+  padding: 25px 30px;
+  border-radius: 10px;
+}
+.winner-left-side {
+  display: flex;
+  column-gap: 40px;
+}
+.winner-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  background-color: aqua;
+  border-radius: 100%;
+  font-size: 30px;
+}
+
+.winner-name {
+  font-size: 25px;
+}
+.winner-vote-count-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.winner-vote-count-number {
+  font-size: 23px;
+}
+.candidate-ranking-list-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0px;
+  margin-top: 30px;
+  /* background-color: red; */
+  align-items: center;
+}
+.candidate-ranking-list-container > :first-child {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+.candidate-ranking-list-container > :last-child {
+  border-bottom-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+.candidate-block {
+  display: flex;
+  padding: 10px 20px;
+  column-gap: 20px;
+  align-items: center;
+  width: 750px;
+  /* background-color: purple; */
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  justify-content: space-evenly;
+}
+.candidate-ranking-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: blue;
+  width: 25px;
+  height: 25px;
+  padding: 10px;
+  border-radius: 100%;
+}
+.candidate-ranking-info {
+  width: 200px;
+}
+
+.candidate-ranking-bar {
+  width: 250px;
+  background-color: gray;
+  height: 10px;
+  border-radius: 18px;
+}
+.candidate-ranking-pill {
+  background-color: beige;
+  height: 10px;
+  border-radius: 18px;
+}

@@ -1,0 +1,10 @@
+.dashboard-layout {
+  display: flex;
+}
+.content {
+  padding: 15px 20px;
+  /* background-color: green; */
+  margin-left: 250px;
+  margin-top: 15px;
+  overflow-y: auto;
+}

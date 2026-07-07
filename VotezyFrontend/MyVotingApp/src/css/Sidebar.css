@@ -1,0 +1,85 @@
+.sidebar {
+  /* background-color: beige; */
+  background-color: white;
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  border-right: 2px solid #e0e0e0;
+  width: 220px;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.08);
+  position: fixed; /* ← fixes sidebar */
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+}
+
+.sidebar-footer {
+  border-top: 2px solid #e0e0e0;
+  margin-top: auto;
+  text-align: center;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+}
+.zy {
+  color: brown;
+}
+.mainMenu {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 5px;
+}
+
+a.active {
+  text-decoration: none;
+  color: black;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.sidebar-header {
+  margin: 10px 0 20px;
+}
+
+.mainMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px 0;
+}
+.nav-item {
+  padding: 4px 6px;
+  display: block;
+}
+.nav-item:hover {
+  background: #9fe1cb;
+}
+
+.nav-item.active {
+  color: #1d9e75;
+  background: #e1f5ee;
+  border-left: 2px solid #1d9e75;
+  font-weight: 500;
+}
+
+.btn-logout {
+  background-color: white;
+  border-radius: 8px;
+  padding: 5px 10px;
+  border: solid 2px #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.btn-logout:hover {
+  background-color: #9fe1cb;
+  color: #1d9e75;
+}
+.admin-design {
+  background-color: #eeedfe;
+  color: #3c3489;
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}

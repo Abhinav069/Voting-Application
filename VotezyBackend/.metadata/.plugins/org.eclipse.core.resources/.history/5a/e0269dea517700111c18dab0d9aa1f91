@@ -1,0 +1,5 @@
+package com.AbhinavLearns.dto;
+
+public class CandidateRankingDTO {
+
+}

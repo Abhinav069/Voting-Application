@@ -1,0 +1,62 @@
+.dashboard-container {
+  display: flex;
+  column-gap: 20px;
+}
+
+.dashboard-items {
+  border: 2px solid #e0e0e0;
+  padding: 10px;
+  /* background-color: beige; */
+  background-color: white;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.highlight-the-count {
+  font-size: 25px;
+}
+.supress-the-color {
+  color: gray;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  width: 1180px;
+  /* background-color: blue; */
+}
+.dashboard-header-heading {
+  font-size: 30px;
+  font-weight: lighter;
+}
+.dashboard-header-election-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dashboard-election-pill-live {
+  padding: 0px 10px;
+  background: #9fe1cb;
+  color: #1d9e75;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.admin-dashboard-icon {
+  color: #1d9e75;
+}
+.dashboard-election-pill-declard {
+  background: #eeedfe;
+  color: #3c3489;
+}
+.dashboard-election-pill-notlive {
+  background: #fff3dc;
+  color: #946b0e;
+}
+
+.adminvoter-navbar {
+  display: flex;
+  column-gap: 15px;
+}

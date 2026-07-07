@@ -1,0 +1,74 @@
+.reg-as-candidate-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  /* background-color: blue; */
+}
+
+.description-for-register {
+  color: gray;
+}
+.head-reg {
+  font-weight: 200;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.reg-form-container {
+  /* background-color: green; */
+  padding: 20px 30px;
+  width: 1160px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+  align-items: center;
+}
+
+.reg-form-common-width {
+  width: 600px;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+.reg-inputs {
+  width: 500px;
+  height: 30px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  padding: 0px 10px;
+}
+.reg-main-form-alignment {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  align-items: center;
+}
+.reg-form-custom-msg {
+  color: gray;
+}
+.btn-reg-candidate {
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.btn-reg-candidate:hover {
+  background-color: #e0e0e0;
+}
+.reg-form-warning {
+  background: #fff3dc;
+  color: #946b0e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.reg-form-diff-color {
+  background-color: white;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+.reg-form-icon-color {
+  color: #1d9e75;
+}
+
+.read-only-reg {
+  background-color: #e0e0e0;
+}
